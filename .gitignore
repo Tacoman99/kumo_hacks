@@ -220,4 +220,4 @@ anthropic.env
 # direnv
 .env.local
 
-*.pyc
+*.pyccredentials.env
